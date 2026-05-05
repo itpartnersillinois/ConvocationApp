@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Sign Controller";
+}
+
+<ilw-content width="page">
+<div class="display student-list">
+    <div class="flex">
+        <label for="autocomplete-overlay">Student Information:</label>
+        <div id="tt-overlay" class="autocomplete-wrapper"></div>
+    </div>
+    <button id="go" class="ilw-button ilw-theme-orange">Use my I-Card Picture</button>
+    <button id="go2" class="ilw-button ilw-theme-orange">Don't use my I-Card Picture</button>
+    <p id="status"></p>
+</div>
+</ilw-content>
+
+<script src="/js/accessible-autocomplete.min.js" type="text/javascript"></script>
+<script src="/js/sign.js" type="text/javascript"></script>
